@@ -1,0 +1,43 @@
+{
+  "name": "Global LNG Exports 2024 (million tonnes)",
+  "children": [
+    {
+      "name": "Atlantic Basin",
+      "children": [
+        { "name": "United States", "value": 85.4 },
+        { "name": "Russia (Europe)", "value": 23.5 },
+        { "name": "Nigeria", "value": 13.8 },
+        { "name": "Algeria", "value": 11.6 },
+        { "name": "Trinidad and Tobago", "value": 7.6 },
+        { "name": "Norway", "value": 5.3 },
+        { "name": "Angola", "value": 3.7 },
+        { "name": "Equatorial Guinea", "value": 3.1 },
+        { "name": "Cameroon", "value": 1.4 },
+        { "name": "Egypt", "value": 0.8 },
+        { "name": "Republic of the Congo", "value": 0.3 }
+      ]
+    },
+    {
+      "name": "Middle East",
+      "children": [
+        { "name": "Qatar", "value": 78.2 },
+        { "name": "Oman", "value": 11.5 },
+        { "name": "United Arab Emirates", "value": 6.0 }
+      ]
+    },
+    {
+      "name": "Pacific Basin",
+      "children": [
+        { "name": "Australia", "value": 79.2 },
+        { "name": "Malaysia", "value": 27.4 },
+        { "name": "Indonesia", "value": 16.8 },
+        { "name": "Russia (Asia)", "value": 10.0 },
+        { "name": "Papua New Guinea", "value": 8.0 },
+        { "name": "Brunei", "value": 4.8 },
+        { "name": "Peru", "value": 3.8 },
+        { "name": "Mozambique", "value": 3.4 },
+        { "name": "Mexico", "value": 0.4 }
+      ]
+    }
+  ]
+}
